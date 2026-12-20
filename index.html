@@ -1,69 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Official website of Mukeshkumar Gogula, Music Composer. Explore music and listen on Spotify.">
-  <meta name="theme-color" content="#090909">
-  <title>Mukeshkumar Gogula | Music Composer</title>
-  <style>
-    :root { --gold:#d6b36a; --gold2:#f2d99b; --bg:#090909; --muted:#b8b1a4; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; color:#f8f5ee; background:var(--bg); font-family:Arial,Helvetica,sans-serif; }
-    a { color:inherit; }
-    .hero { min-height:88vh; display:flex; align-items:center; justify-content:center; text-align:center; padding:70px 22px; position:relative; overflow:hidden; background:radial-gradient(ellipse at 50% 38%, #302516 0%, #15110c 34%, #090909 72%); }
-    .hero:before,.hero:after { content:""; position:absolute; width:360px; height:360px; border:1px solid rgba(214,179,106,.18); border-radius:50%; }
-    .hero:before { transform:scale(1.45); }
-    .hero:after { transform:scale(1.9); }
-    .content { position:relative; z-index:1; max-width:900px; }
-    .eyebrow { color:var(--gold2); letter-spacing:.35em; text-transform:uppercase; font-size:12px; }
-    h1 { font-family:Georgia,serif; font-weight:400; font-size:clamp(42px,8vw,86px); line-height:1.04; margin:24px 0 16px; }
-    .role { color:var(--muted); letter-spacing:.22em; text-transform:uppercase; font-size:13px; }
-    .line { width:76px; height:1px; background:var(--gold); margin:30px auto; }
-    .intro { color:#d4cec2; font-size:17px; line-height:1.8; max-width:600px; margin:0 auto 32px; }
-    .btn { display:inline-block; padding:15px 25px; border:1px solid var(--gold); color:#090909; background:linear-gradient(135deg,var(--gold2),var(--gold)); text-decoration:none; letter-spacing:.1em; text-transform:uppercase; font-size:12px; font-weight:bold; }
-    .btn:hover { filter:brightness(1.12); }
-    nav { display:flex; justify-content:center; gap:28px; flex-wrap:wrap; padding:22px; border-bottom:1px solid #29251e; background:#0d0c0a; }
-    nav a { text-decoration:none; color:#d7c9a9; font-size:12px; letter-spacing:.16em; text-transform:uppercase; }
-    section { padding:76px 22px; max-width:1000px; margin:auto; }
-    h2 { font:400 clamp(28px,4vw,42px) Georgia,serif; text-align:center; margin:0 0 16px; }
-    .sub { text-align:center; color:var(--muted); line-height:1.7; margin:0 auto 35px; max-width:620px; }
-    .spotify-wrap { max-width:720px; margin:auto; padding:14px; border:1px solid #3a3020; background:linear-gradient(145deg,#17130d,#0d0d0d); }
-    iframe { display:block; width:100%; border:0; border-radius:12px; min-height:352px; }
-    .contact { text-align:center; border-top:1px solid #29251e; }
-    footer { padding:24px; text-align:center; color:#827b6e; font-size:12px; border-top:1px solid #24211b; }
-    @media(max-width:600px) { nav { gap:16px; } nav a { font-size:10px; } .hero { min-height:78vh; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Official website of Mukeshkumar Gogula, Music Composer.">
+<meta name="theme-color" content="#090909">
+<title>Mukeshkumar Gogula | Music Composer</title>
+<style>
+  :root { --gold:#d6b36a; --gold2:#f2d99b; --muted:#a9a396; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; color:#f8f5ee; background:#090909; font-family:Roboto,Arial,sans-serif; }
+  a { color:inherit; }
+  .hero { min-height:88vh; display:flex; align-items:center; justify-content:center; text-align:center; position:relative; overflow:hidden; padding:40px 20px; background:radial-gradient(circle at center,#2a2016 0%,#0b0b0b 60%); }
+  .hero:before,.hero:after { content:""; position:absolute; width:90vmin; height:90vmin; border:1px solid rgba(214,179,106,.25); border-radius:50%; }
+  .hero:before { transform:scale(1.45); }
+  .hero:after { transform:scale(1.9); }
+  .content { position:relative; z-index:1; max-width:640px; }
+  .eyebrow { color:var(--gold2); letter-spacing:.5em; font-size:14px; text-transform:uppercase; }
+  h1 { font-family:Georgia,serif; font-weight:400; font-size:clamp(44px,10vw,84px); line-height:1.05; margin:24px 0 16px; }
+  .role { color:var(--muted); letter-spacing:.4em; text-transform:uppercase; }
+  .line { width:76px; height:1px; background:var(--gold); margin:30px auto; }
+  .intro { color:#d4cec2; font-size:17px; line-height:1.8; }
+  .btn { display:inline-block; padding:16px 36px; margin-top:20px; background:linear-gradient(135deg,var(--gold2),var(--gold)); color:#111; font-weight:700; letter-spacing:.15em; text-transform:uppercase; text-decoration:none; }
+  .btn:hover { filter:brightness(1.12); }
+  nav { display:flex; justify-content:center; gap:28px; padding:26px 10px; border-bottom:1px solid rgba(255,255,255,.08); }
+  nav a { text-decoration:none; color:var(--gold2); letter-spacing:.2em; text-transform:uppercase; font-size:14px; }
+  section { padding:76px 22px; max-width:900px; margin:0 auto; }
+  h2 { font-weight:400; font-size:clamp(28px,4vw,42px); text-align:center; margin:0 0 12px; font-family:Georgia,serif; }
+  .sub { text-align:center; color:var(--muted); margin:0 0 30px; }
+  .spotify-wrap { max-width:720px; margin:0 auto; }
+  iframe { display:block; width:100%; border:0; border-radius:12px; }
+  .card { border:1px solid rgba(214,179,106,.35); padding:18px; text-align:center; }
+  .card h3 { margin:0 0 6px; color:var(--gold2); font-weight:400; }
+  .card p { margin:4px 0 0; color:#d4cec2; }
+  .card .date { color:var(--gold); }
+  .contact { text-align:center; border-top:1px solid rgba(255,255,255,.08); }
+  footer { padding:24px; text-align:center; color:var(--muted); border-top:1px solid rgba(255,255,255,.08); }
+  @media(max-width:600px){ nav { gap:16px; } }
+</style>
 </head>
 <body>
-  <header class="hero" id="home">
-    <div class="content">
-      <div class="eyebrow">Official Website</div>
-      <h1>Mukeshkumar<br>Gogula</h1>
-      <div class="role">Music Composer</div>
-      <div class="line"></div>
-      <p class="intro">Welcome to the official website. Explore my music and listen to my releases on Spotify.</p>
-      <a class="btn" href="https://open.spotify.com/artist/28ZWaC2YSskWMySIKgdkRn" target="_blank" rel="noopener">Listen on Spotify</a>
+
+<header class="hero" id="home">
+  <div class="content">
+    <div class="eyebrow">Official Website</div>
+    <h1>Mukeshkumar<br>Gogula</h1>
+    <div class="role">Music Composer</div>
+    <div class="line"></div>
+    <p class="intro">Welcome to the official website. Explore my music and listen to my releases on Spotify.</p>
+    <a class="btn" href="https://open.spotify.com/artist/28ZWaC2YSskWMySIKgdkRn" target="_blank" rel="noopener">Listen on Spotify</a>
+  </div>
+</header>
+
+<nav aria-label="Main navigation">
+  <a href="#home">Home</a><a href="#music">Music</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="music">
+  <h2>My Music</h2>
+  <p class="sub">Listen to Mukeshkumar Gogula on Spotify</p>
+  <div class="spotify-wrap">
+    <iframe title="Mukeshkumar Gogula on Spotify" src="https://open.spotify.com/embed/artist/28ZWaC2YSskWMySIKgdkRn" height="352" loading="lazy" allow="encrypted-media"></iframe>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <p class="sub">Films, songs and releases by Mukeshkumar Gogula</p>
+  <div style="max-width:620px;margin:0 auto;display:grid;gap:14px">
+    <div class="card">
+      <h3>QR Code (Short Film)</h3>
+      <p>Music Composer: Mukeshkumar Gogula</p>
+      <p class="date">BGM / Theme Music: Dec 23, 2026</p>
+      <p class="date">QR Code Songs: Jan 1, 2027</p>
     </div>
-  </header>
-  <nav aria-label="Main navigation">
-    <a href="#home">Home</a><a href="#music">Music</a><a href="#contact">Contact</a>
-  </nav>
-  <main>
-    <section id="music">
-      <h2>My Music</h2>
-      <p class="sub">Listen to Mukeshkumar Gogula on Spotify.</p>
-      <div class="spotify-wrap">
-        <iframe title="Mukeshkumar Gogula on Spotify" src="https://open.spotify.com/embed/artist/28ZWaC2YSskWMySIKgdkRn?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-      </div>
-    </section>
-    <section class="contact" id="contact">
-      <h2>Contact</h2>
-      <p class="sub">For music-related enquiries, connect through my Spotify artist profile.</p>
-      <a class="btn" href="https://open.spotify.com/artist/28ZWaC2YSskWMySIKgdkRn" target="_blank" rel="noopener">Spotify Artist Profile</a>
-    </section>
-  </main>
-  <footer>© <span id="year">2026</span> Mukeshkumar Gogula · Music Composer</footer>
+    <div class="card">
+      <h3>Naku Telisina Jeevitham</h3>
+      <p>Songs releasing January 2027</p>
+    </div>
+    <div class="card">
+      <h3>Gunde Adhiripoye Twist</h3>
+      <p>Original song</p>
+    </div>
+    <div class="card">
+      <h3>Bala Writing (Logo Film)</h3>
+      <p>Cinematic title film with original music</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+  <p class="sub">Follow and get in touch</p>
+  <a class="btn" style="margin:6px" href="https://youtube.com/@MukeshkumarGogula" target="_blank" rel="noopener">YouTube</a>
+  <a class="btn" style="margin:6px" href="https://instagram.com/mukeshkumar_gogula" target="_blank" rel="noopener">Instagram</a>
+</section>
+
+</main>
+
+<footer>© <span id="year">2026</span> Mukeshkumar Gogula. All rights reserved.</footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
