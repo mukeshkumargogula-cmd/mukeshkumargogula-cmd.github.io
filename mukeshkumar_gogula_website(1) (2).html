@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official website of Mukeshkumar Gogula, Music Composer. Explore music and listen on Spotify.">
+  <meta name="theme-color" content="#090909">
+  <title>Mukeshkumar Gogula | Music Composer</title>
+  <style>
+    :root { --gold:#d6b36a; --gold2:#f2d99b; --bg:#090909; --muted:#b8b1a4; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:#f8f5ee; background:var(--bg); font-family:Arial,Helvetica,sans-serif; }
+    a { color:inherit; }
+    .hero { min-height:88vh; display:flex; align-items:center; justify-content:center; text-align:center; padding:70px 22px; position:relative; overflow:hidden; background:radial-gradient(ellipse at 50% 38%, #302516 0%, #15110c 34%, #090909 72%); }
+    .hero:before,.hero:after { content:""; position:absolute; width:360px; height:360px; border:1px solid rgba(214,179,106,.18); border-radius:50%; }
+    .hero:before { transform:scale(1.45); }
+    .hero:after { transform:scale(1.9); }
+    .content { position:relative; z-index:1; max-width:900px; }
+    .eyebrow { color:var(--gold2); letter-spacing:.35em; text-transform:uppercase; font-size:12px; }
+    h1 { font-family:Georgia,serif; font-weight:400; font-size:clamp(42px,8vw,86px); line-height:1.04; margin:24px 0 16px; }
+    .role { color:var(--muted); letter-spacing:.22em; text-transform:uppercase; font-size:13px; }
+    .line { width:76px; height:1px; background:var(--gold); margin:30px auto; }
+    .intro { color:#d4cec2; font-size:17px; line-height:1.8; max-width:600px; margin:0 auto 32px; }
+    .btn { display:inline-block; padding:15px 25px; border:1px solid var(--gold); color:#090909; background:linear-gradient(135deg,var(--gold2),var(--gold)); text-decoration:none; letter-spacing:.1em; text-transform:uppercase; font-size:12px; font-weight:bold; }
+    .btn:hover { filter:brightness(1.12); }
+    nav { display:flex; justify-content:center; gap:28px; flex-wrap:wrap; padding:22px; border-bottom:1px solid #29251e; background:#0d0c0a; }
+    nav a { text-decoration:none; color:#d7c9a9; font-size:12px; letter-spacing:.16em; text-transform:uppercase; }
+    section { padding:76px 22px; max-width:1000px; margin:auto; }
+    h2 { font:400 clamp(28px,4vw,42px) Georgia,serif; text-align:center; margin:0 0 16px; }
+    .sub { text-align:center; color:var(--muted); line-height:1.7; margin:0 auto 35px; max-width:620px; }
+    .spotify-wrap { max-width:720px; margin:auto; padding:14px; border:1px solid #3a3020; background:linear-gradient(145deg,#17130d,#0d0d0d); }
+    iframe { display:block; width:100%; border:0; border-radius:12px; min-height:352px; }
+    .contact { text-align:center; border-top:1px solid #29251e; }
+    footer { padding:24px; text-align:center; color:#827b6e; font-size:12px; border-top:1px solid #24211b; }
+    @media(max-width:600px) { nav { gap:16px; } nav a { font-size:10px; } .hero { min-height:78vh; } }
+  </style>
+</head>
+<body>
+  <header class="hero" id="home">
+    <div class="content">
+      <div class="eyebrow">Official Website</div>
+      <h1>Mukeshkumar<br>Gogula</h1>
+      <div class="role">Music Composer</div>
+      <div class="line"></div>
+      <p class="intro">Welcome to the official website. Explore my music and listen to my releases on Spotify.</p>
+      <a class="btn" href="https://open.spotify.com/artist/28ZWaC2YSskWMySIKgdkRn" target="_blank" rel="noopener">Listen on Spotify</a>
+    </div>
+  </header>
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#music">Music</a><a href="#contact">Contact</a>
+  </nav>
+  <main>
+    <section id="music">
+      <h2>My Music</h2>
+      <p class="sub">Listen to Mukeshkumar Gogula on Spotify.</p>
+      <div class="spotify-wrap">
+        <iframe title="Mukeshkumar Gogula on Spotify" src="https://open.spotify.com/embed/artist/28ZWaC2YSskWMySIKgdkRn?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <p class="sub">For music-related enquiries, connect through my Spotify artist profile.</p>
+      <a class="btn" href="https://open.spotify.com/artist/28ZWaC2YSskWMySIKgdkRn" target="_blank" rel="noopener">Spotify Artist Profile</a>
+    </section>
+  </main>
+  <footer>© <span id="year">2026</span> Mukeshkumar Gogula · Music Composer</footer>
+</body>
+</html>
